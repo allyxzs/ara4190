@@ -1,0 +1,10 @@
+name: ara4190
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Pet Emergencies Planner — Local planner for pet emergencies with routine, tasks, deadlines and on-device reminders (ARA 4190, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4190:
+    main: src/main.cr
