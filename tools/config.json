@@ -1,0 +1,33 @@
+{
+ "n": 4190,
+ "name": "Pet Emergencies Planner",
+ "function": "Local planner for pet emergencies with routine, tasks, deadlines and on-device reminders",
+ "palette": "#f87171",
+ "layout": "stack",
+ "port": 41900,
+ "defaults": [
+  12.0,
+  5.0,
+  2.0,
+  4.0
+ ],
+ "result": [
+  7.0,
+  1.75,
+  12.0,
+  41.67
+ ],
+ "inputs": [
+  "Planned emergency-readiness steps",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"20\" y=\"34\" width=\"80\" height=\"62\" rx=\"14\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"8\"/><path d=\"M60 48 v34 M43 65 h34\" stroke=\"#f87171\" stroke-width=\"10\" stroke-linecap=\"round\"/></svg>"
+}
